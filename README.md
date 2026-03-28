@@ -8,7 +8,7 @@ Tech Stack
 - **Authentication:** JSON Web Token (JWT) & Bcrypt (Password Hashing)
 
 Features
-- **CRUD Operations:** สร้าง, ดู, แก้ไขสถานะ และลบงานได้
+- **CRUD Operations:** สร้าง, ดู และลบงานได้
 - **User Authentication:** ระบบสมัครสมาชิกและล็อกอินที่ปลอดภัย
 - **Personalized Data:** ผู้ใช้แต่ละคนจะเห็นเฉพาะงานของตัวเองเท่านั้น
 - **Responsive Design:** รองรับการใช้งานทั้งบนหน้าจอคอมพิวเตอร์และมือถือ
